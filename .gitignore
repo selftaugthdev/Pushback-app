@@ -1,0 +1,17 @@
+# Xcode
+*.xcodeproj/
+!*.xcodeproj/project.pbxproj
+xcuserdata/
+DerivedData/
+*.xcresult
+.build/
+
+# xcodegen output is regenerated from project.yml
+Pushback.xcodeproj/
+
+# macOS
+.DS_Store
+
+# Secrets
+*.plist.secret
+.env

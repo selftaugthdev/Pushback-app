@@ -1,0 +1,170 @@
+[
+  {
+    "id": "gaslight-denial",
+    "name": "Flat Denial",
+    "module": "gaslighting",
+    "definition": "Denying that something you both witnessed ever happened, so you start doubting your own record of events.",
+    "tell": "\"That never happened\" about something you clearly remember, delivered with total confidence."
+  },
+  {
+    "id": "gaslight-memory",
+    "name": "Memory Rewrite",
+    "module": "gaslighting",
+    "definition": "Recasting your accurate memory as unreliable, often dressed up as concern for you.",
+    "tell": "\"You always remember things wrong\" — the problem is relocated from their behavior to your mind."
+  },
+  {
+    "id": "gaslight-emotion",
+    "name": "Sensitivity Card",
+    "module": "gaslighting",
+    "definition": "Reframing your reasonable reaction as an overreaction, so the conversation becomes about your feelings instead of their behavior.",
+    "tell": "\"You're too sensitive\" / \"you're overreacting\" arrives instead of any answer to what you actually raised."
+  },
+  {
+    "id": "guilt-trip-sacrifice",
+    "name": "The Ledger",
+    "module": "guilt-obligation",
+    "definition": "Invoking past favors or sacrifices as a debt you must repay with compliance.",
+    "tell": "\"After everything I've done for you…\" — the past is billed against your present 'no'."
+  },
+  {
+    "id": "guilt-trip-martyr",
+    "name": "The Martyr Move",
+    "module": "guilt-obligation",
+    "definition": "Performing suffering caused by your boundary so that you retract it to stop feeling cruel.",
+    "tell": "\"Don't worry about me, I'll be fine\" said in a way engineered to make you worry about them."
+  },
+  {
+    "id": "obligation-binding",
+    "name": "Duty Chains",
+    "module": "guilt-obligation",
+    "definition": "Claiming a role or relationship automatically obligates you, so refusing makes you a bad person by definition.",
+    "tell": "\"Family means you…\" / \"a real friend would…\" — the label does the arguing."
+  },
+  {
+    "id": "darvo",
+    "name": "DARVO",
+    "module": "darvo-blame",
+    "definition": "Deny, Attack, Reverse Victim and Offender: you raise a problem and end the conversation apologizing to them.",
+    "tell": "Within seconds of your complaint, the topic is their pain and your cruelty for bringing it up."
+  },
+  {
+    "id": "blame-reversal",
+    "name": "Look What You Made Me Do",
+    "module": "darvo-blame",
+    "definition": "Framing their bad behavior as something your behavior caused, making you responsible for their choices.",
+    "tell": "Their action gets your name on it: \"I wouldn't have to X if you didn't Y.\""
+  },
+  {
+    "id": "minimizing",
+    "name": "The Shrink Ray",
+    "module": "darvo-blame",
+    "definition": "Shrinking the significance of what happened so objecting to it seems disproportionate.",
+    "tell": "\"It was just a joke\" / \"it's not a big deal\" — the size of the offense is renegotiated after the fact."
+  },
+  {
+    "id": "love-bombing",
+    "name": "Love Bombing",
+    "module": "love-bombing",
+    "definition": "Overwhelming affection, praise, and commitment far ahead of the actual relationship, creating obligation and speed.",
+    "tell": "Soulmate language and big plans before they could plausibly know you; discomfort with your slower pace."
+  },
+  {
+    "id": "future-faking",
+    "name": "Future Faking",
+    "module": "love-bombing",
+    "definition": "Detailed promises about a shared future used as currency now, with no intention or track record of delivery.",
+    "tell": "Vivid tomorrow, vague today: the promised future does work the present relationship isn't doing."
+  },
+  {
+    "id": "backhanded-compliment",
+    "name": "Backhanded Compliment",
+    "module": "passive-aggression",
+    "definition": "An insult wrapped in praise, deniable as kindness if you object.",
+    "tell": "The compliment needs a second to sting: \"You're so brave to wear that.\""
+  },
+  {
+    "id": "weaponized-incompetence",
+    "name": "Strategic Helplessness",
+    "module": "passive-aggression",
+    "definition": "Performing inability at a task so you stop asking and just do it yourself.",
+    "tell": "\"You're just better at it\" — competence everywhere except the shared chores."
+  },
+  {
+    "id": "joke-cover",
+    "name": "Just Joking",
+    "module": "passive-aggression",
+    "definition": "Delivering a real jab, then retreating to \"it was a joke\" so your objection becomes humorlessness.",
+    "tell": "The 'joke' targets a known insecurity, and the room's laughter is doing the enforcement."
+  },
+  {
+    "id": "silent-treatment",
+    "name": "Silent Treatment",
+    "module": "stonewalling",
+    "definition": "Withdrawing communication as punishment, making you work to restore contact instead of resolving the issue.",
+    "tell": "\"I'm fine\" plus days of frost; warmth returns only when you capitulate."
+  },
+  {
+    "id": "stonewalling",
+    "name": "The Wall",
+    "module": "stonewalling",
+    "definition": "Refusing to engage with a topic at all — deflecting, leaving, going blank — so the issue can never be processed.",
+    "tell": "Every attempt at the conversation dies at the same wall: \"I'm not doing this right now\" (and never later)."
+  },
+  {
+    "id": "triangulation",
+    "name": "Triangulation",
+    "module": "triangulation",
+    "definition": "Pulling third parties (real or invented) into a two-person conflict to outnumber you.",
+    "tell": "\"Everyone thinks…\" / \"even your mother agrees…\" — anonymous juries you can't cross-examine."
+  },
+  {
+    "id": "social-pressure",
+    "name": "The Chorus",
+    "module": "triangulation",
+    "definition": "Using group consensus or public settings to make your refusal socially expensive.",
+    "tell": "The ask happens in front of an audience, so 'no' now costs a scene."
+  },
+  {
+    "id": "moving-goalposts",
+    "name": "Moving Goalposts",
+    "module": "triangulation",
+    "definition": "Changing the success criteria each time you meet them, so approval stays permanently out of reach.",
+    "tell": "You did the thing they asked; the ask has quietly become a different thing."
+  },
+  {
+    "id": "credit-stealing",
+    "name": "Credit Capture",
+    "module": "workplace",
+    "definition": "Presenting or accepting your work as someone else's, usually in settings where correcting it feels petty.",
+    "tell": "Your work gets praised in the room — attached to another name — and the moment to object is socially booby-trapped."
+  },
+  {
+    "id": "false-urgency",
+    "name": "Manufactured Emergency",
+    "module": "workplace",
+    "definition": "Creating artificial time pressure so you agree before you can think or consult anyone.",
+    "tell": "\"I need an answer right now\" on a decision that has no natural deadline."
+  },
+  {
+    "id": "fair-disagreement",
+    "name": "Honest Disagreement",
+    "module": "fair-play",
+    "definition": "Someone directly disagreeing with you, without distortion or character attack. Not manipulation.",
+    "tell": "They engage your actual point, own their opinion as theirs, and can tolerate you still disagreeing."
+  },
+  {
+    "id": "fair-boundary",
+    "name": "Their Boundary",
+    "module": "fair-play",
+    "definition": "Someone telling you no clearly and kindly. It can sting; it is not stonewalling or punishment.",
+    "tell": "The 'no' is specific, explained once, and comes with continued warmth — not frost or scorekeeping."
+  },
+  {
+    "id": "fair-feedback",
+    "name": "Valid Criticism",
+    "module": "fair-play",
+    "definition": "Accurate, specific feedback about your behavior. Uncomfortable, but not an attack.",
+    "tell": "It names a behavior (not your character), includes specifics, and the person delivering it takes no pleasure in it."
+  }
+]

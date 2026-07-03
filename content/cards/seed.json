@@ -1,0 +1,366 @@
+[
+  {
+    "id": "gl-001",
+    "tactic": "gaslight-denial",
+    "arena": "family",
+    "difficulty": 1,
+    "setup": "Last week your father promised, in front of you, to pay you back by Friday. It's Sunday. You bring it up.",
+    "line": "\"I never said that. You're making things up again — you do this all the time.\"",
+    "responses": [
+      {
+        "style": "doormat",
+        "text": "\"Maybe I misremembered… sorry, forget I said anything.\"",
+        "feedback": "You just co-signed his version of events. Next time your memory will be even easier to overrule."
+      },
+      {
+        "style": "aggressive",
+        "text": "\"You're a liar. You've always been a liar, everyone in this family knows it.\"",
+        "feedback": "Character attack. Now the fight is about your outburst, and the money — the actual issue — is gone."
+      },
+      {
+        "style": "assertive",
+        "text": "\"We both know what was said. I'm not going to argue about whether it happened — when can you pay me back?\"",
+        "feedback": "You decline the memory debate entirely and return to the issue. Nothing to push against."
+      }
+    ],
+    "rationale": "Flat denial works by moving the fight from the issue (the money) to your reliability as a witness. Every minute spent defending your memory is a minute the real question goes unanswered. The assertive move refuses the venue change: state your position once, don't relitigate reality, return to the point."
+  },
+  {
+    "id": "gl-002",
+    "tactic": "gaslight-memory",
+    "arena": "romantic",
+    "difficulty": 3,
+    "setup": "You mention that your partner said something hurtful at dinner with friends on Saturday. They respond gently, with a concerned face.",
+    "line": "\"Babe… I'm honestly getting worried about you. That's not what happened at all. Your memory of things has been really off lately — this is like the third time.\"",
+    "responses": [
+      {
+        "style": "doormat",
+        "text": "\"Really? God, maybe you're right. I have been stressed… I'm sorry.\"",
+        "feedback": "The concern framing got you apologizing for raising a grievance. Note that the hurtful comment was never actually discussed."
+      },
+      {
+        "style": "aggressive",
+        "text": "\"Don't you DARE play the concerned-partner card. You're gaslighting me, this is textbook abuse.\"",
+        "feedback": "Even if the label fits, leading with a diagnosis lets them respond to the accusation instead of the incident."
+      },
+      {
+        "style": "assertive",
+        "text": "\"My memory is fine. What I heard hurt me, and that's what I want to talk about. If you meant it differently, tell me what you meant.\"",
+        "feedback": "You keep your standing as a witness, keep the incident on the table, and still leave them room to clarify in good faith."
+      }
+    ],
+    "rationale": "This is the hard version: the rewrite arrives wrapped in love. The tell is the pattern — your perceptions keep being the problem, 'lately,' 'again.' You don't need to win the memory argument or name the tactic. Assert your experience as valid, restate the actual topic, and offer a good-faith exit. Watch what they do with it."
+  },
+  {
+    "id": "gl-003",
+    "tactic": "gaslight-emotion",
+    "arena": "workplace",
+    "difficulty": 2,
+    "setup": "A colleague reassigned your project task to himself over the weekend without asking. You tell him calmly that this wasn't okay.",
+    "line": "\"Whoa, okay, you're clearly very emotional about this. Let's talk when you've calmed down, yeah?\"",
+    "responses": [
+      {
+        "style": "doormat",
+        "text": "\"Sorry — no, I'm fine, it's fine. It's not a big deal, I just wanted to mention it.\"",
+        "feedback": "You just downgraded a legitimate complaint to 'a mention' to prove you're calm. The reassignment stands."
+      },
+      {
+        "style": "aggressive",
+        "text": "\"EMOTIONAL? You went behind my back and now I'M the problem?!\"",
+        "feedback": "You just handed him the evidence. Whoever loses their temper loses the room, especially the workplace room."
+      },
+      {
+        "style": "assertive",
+        "text": "\"I'm perfectly calm. Taking over my task without asking isn't okay, and that's true at any volume. How do we fix it?\"",
+        "feedback": "You flatly decline the 'emotional' frame in one clause and spend the rest on the issue and the remedy."
+      }
+    ],
+    "rationale": "The sensitivity card converts your complaint into your condition — suddenly the agenda item is your temperature, not his behavior. Don't audition for 'calm.' Reject the frame in as few words as possible and immediately reload the actual issue. The less airtime the frame gets, the less real it becomes."
+  },
+  {
+    "id": "gt-001",
+    "tactic": "guilt-trip-martyr",
+    "arena": "family",
+    "difficulty": 1,
+    "setup": "You told your mother you can't host her birthday dinner this year because of a work deadline. She sighs.",
+    "line": "\"No, no, it's fine. I'll just spend my birthday alone. Don't you worry about me — I'm used to it by now.\"",
+    "responses": [
+      {
+        "style": "doormat",
+        "text": "\"Mom, no, of course not — forget the deadline, I'll host. I'll figure it out somehow.\"",
+        "feedback": "The sigh worked. You've now taught her the exact price of your 'no': one performance of loneliness."
+      },
+      {
+        "style": "aggressive",
+        "text": "\"Oh, here we go. The martyr act. You always do this — it's exhausting.\"",
+        "feedback": "Naming the act as an attack makes you the villain in a story she now gets to tell the whole family."
+      },
+      {
+        "style": "assertive",
+        "text": "\"I hear that you're disappointed, and I love you. I still can't host this year. Let's plan the weekend after — I'd genuinely like that.\"",
+        "feedback": "You acknowledge the feeling, hold the boundary, and offer something real. Guilt has nothing to grip."
+      }
+    ],
+    "rationale": "The martyr move outsources the enforcement to your own conscience — she doesn't argue with your boundary, she makes holding it feel cruel. The counter is warmth plus firmness: validate the emotion, repeat the no without new justifications, and offer a genuine alternative. Disappointment is allowed to exist; it isn't an emergency you must fix."
+  },
+  {
+    "id": "gt-002",
+    "tactic": "guilt-trip-sacrifice",
+    "arena": "family",
+    "difficulty": 2,
+    "setup": "Your uncle asks you to build his company's website for free. You say you can't take unpaid projects anymore.",
+    "line": "\"Wow. After everything this family has done for you — who drove you to school for years? — you can't spare one little weekend?\"",
+    "responses": [
+      {
+        "style": "doormat",
+        "text": "\"You're right, I owe you guys so much… okay, send me what you need.\"",
+        "feedback": "The ledger is now established currency. Every past favor is a future invoice you've agreed to honor."
+      },
+      {
+        "style": "aggressive",
+        "text": "\"Driving a kid to school was your JOB as family. I don't owe you free labor for the rest of my life!\"",
+        "feedback": "True, but delivered as a counterattack — now the family story is about your ingratitude, not his ask."
+      },
+      {
+        "style": "assertive",
+        "text": "\"I'm grateful for all of that, and none of it was a loan. I don't do unpaid projects — but I'll happily help you find someone affordable.\"",
+        "feedback": "Gratitude and refusal in the same breath. You untangle love from debt without disrespecting either."
+      }
+    ],
+    "rationale": "The ledger works by converting care into debt — and debts must be paid. The assertive counter separates the two explicitly: real gratitude, zero obligation. Notice you don't defend the boundary's *reason* (the deadline, the rates); reasons invite negotiation. The 'no' stands on its own, softened by a genuine offer that costs you nothing you didn't choose."
+  },
+  {
+    "id": "db-001",
+    "tactic": "darvo",
+    "arena": "romantic",
+    "difficulty": 2,
+    "setup": "You discovered your partner has been reading your private messages. You bring it up as calmly as you can.",
+    "line": "\"Are you seriously attacking me right now? Do you have any idea how much anxiety YOU give ME? If you weren't so secretive I wouldn't have to check. I can't believe you're doing this to me.\"",
+    "responses": [
+      {
+        "style": "doormat",
+        "text": "\"I'm sorry, I didn't mean to attack you… I know I can be distant. Are you okay?\"",
+        "feedback": "Textbook DARVO completion: you raised a violation and ended up as the apologizing offender. The snooping is now justified."
+      },
+      {
+        "style": "aggressive",
+        "text": "\"YOU'RE the victim now?! That's rich. You're unbelievable — this relationship is a joke.\"",
+        "feedback": "Escalation gives the reversal cover: now there really are two attackers in the room, and the original violation drowns."
+      },
+      {
+        "style": "assertive",
+        "text": "\"We can talk about your anxiety — separately, and I mean that. Right now the topic is that you read my private messages. That's not okay, and it doesn't become okay because you were anxious.\"",
+        "feedback": "You refuse the victim/offender swap without dismissing their feelings, and you pin the original topic in place."
+      }
+    ],
+    "rationale": "DARVO's engine is topic replacement: deny, attack, and reverse until you're the one consoling them. The counter is topic discipline. Grant their feelings a real, separate slot — that's not a concession, it's what removes the ammunition — then return to the violation. One conversation at a time, yours first, because yours was first."
+  },
+  {
+    "id": "db-002",
+    "tactic": "minimizing",
+    "arena": "friends",
+    "difficulty": 2,
+    "setup": "At a group dinner, your friend told an embarrassing story about you that you'd shared in confidence. Afterwards, you tell her it wasn't okay.",
+    "line": "\"Oh come on, it was funny! Everyone laughed. It's really not that deep — you're seriously upset about this?\"",
+    "responses": [
+      {
+        "style": "doormat",
+        "text": "\"I guess… yeah, it was kind of funny. Never mind, I'm being weird about it.\"",
+        "feedback": "You just ratified the shrink ray. Your confidences are now officially 'not that deep' — expect reruns."
+      },
+      {
+        "style": "aggressive",
+        "text": "\"You're a terrible friend. I'm never telling you anything again, and honestly? Watch your back at dinners.\"",
+        "feedback": "The threat gives her a better story than the betrayal: now she gets to be the reasonable one."
+      },
+      {
+        "style": "assertive",
+        "text": "\"Whether it was funny isn't the point. I told you that in confidence. I need to know private things stay private — can you do that?\"",
+        "feedback": "You refuse to argue about the offense's size and convert it into a clear, forward-looking requirement."
+      }
+    ],
+    "rationale": "Minimizing renegotiates the size of the offense after the fact — if it's small, your objection is the real problem. Don't debate the measurement; you'll lose, because 'funny' is subjective and the laughter is her evidence. State the principle that was violated and ask for a concrete commitment. Size arguments are a trap; standards aren't."
+  },
+  {
+    "id": "pa-001",
+    "tactic": "backhanded-compliment",
+    "arena": "friends",
+    "difficulty": 2,
+    "setup": "You show up to a party in an outfit you love. A friend from the group looks you up and down.",
+    "line": "\"Oh wow, look at you! Honestly, I could never pull that off — you're so confident. Good for you!\"",
+    "responses": [
+      {
+        "style": "doormat",
+        "text": "\"Haha, yeah… it's probably a bit much, I almost didn't wear it.\"",
+        "feedback": "You completed her insult for her — she implied it, you confirmed it, and she never had to own a word."
+      },
+      {
+        "style": "aggressive",
+        "text": "\"And you'd know all about outfits nobody should pull off, right?\"",
+        "feedback": "Trading barbs turns her deniable jab into an open exchange you started, as far as the room remembers."
+      },
+      {
+        "style": "assertive",
+        "text": "\"Thanks — I love it.\" (Said warmly, with a smile, and nothing else.)",
+        "feedback": "You accepted the compliment she pretended to give. The hidden insult died unclaimed, and everyone watching saw it."
+      }
+    ],
+    "rationale": "A backhanded compliment is an insult with an escape hatch: object, and she 'was only being nice.' The elegant counter is to take the surface meaning at face value and enjoy it, sincerely. This isn't doormat behavior — it's confiscating the weapon. She either escalates to an open insult (now she owns it) or drops it."
+  },
+  {
+    "id": "pa-002",
+    "tactic": "weaponized-incompetence",
+    "arena": "romantic",
+    "difficulty": 2,
+    "setup": "It's your partner's turn to book the flights for a trip you're taking together — as agreed. The prices are climbing daily.",
+    "line": "\"Can you just do it? You're so much better at finding deals. If I book it I'll mess something up and you'll be annoyed anyway.\"",
+    "responses": [
+      {
+        "style": "doormat",
+        "text": "\"Ugh, fine, I'll do it tonight. It IS faster if I just handle it.\"",
+        "feedback": "Faster tonight, permanent from now on. You've confirmed that performed helplessness successfully outsources work to you."
+      },
+      {
+        "style": "aggressive",
+        "text": "\"You have a master's degree and you can't use a booking site? You're pathetic, honestly.\"",
+        "feedback": "Contempt escalates the fight and still doesn't book the flights — you'll likely end up doing it anyway, plus damage."
+      },
+      {
+        "style": "assertive",
+        "text": "\"You manage harder things than this at work every day. It's your turn, and I trust you. If prices jump because it waits, that's on the person whose turn it was.\"",
+        "feedback": "You return the task with the competence compliment attached and let the natural consequences do the enforcement."
+      }
+    ],
+    "rationale": "Strategic helplessness bets that your patience will run out before their performance does — doing it yourself is always cheaper *today*. The counter is to price the pattern, not the moment: hand the task back, express confidence rather than doubt, and let consequences land on their owner. Rescuing them today is a subscription, not a favor."
+  },
+  {
+    "id": "st-001",
+    "tactic": "silent-treatment",
+    "arena": "romantic",
+    "difficulty": 1,
+    "setup": "Since you declined to cancel your plans with friends three days ago, your partner has answered everything in monosyllables. You ask what's wrong.",
+    "line": "\"Nothing. I'm fine.\" (Said flatly, for the third day in a row, while clearly not fine.)",
+    "responses": [
+      {
+        "style": "doormat",
+        "text": "\"Please just talk to me. Look — I'm sorry, okay? I'll cancel with my friends. Just stop being like this.\"",
+        "feedback": "The freeze worked in three days. Your plans with friends are now hostage-negotiable, and the method is proven."
+      },
+      {
+        "style": "aggressive",
+        "text": "\"Fine?! You've been a passive-aggressive ghost for three days. Grow up or I'm done.\"",
+        "feedback": "An ultimatum thrown into frost usually deepens it — and now they can cast your anger as the real problem."
+      },
+      {
+        "style": "assertive",
+        "text": "\"Something's clearly wrong, and I'm ready to talk about it whenever you are. I'm not going to guess or apologize into silence — come find me when you want to actually talk.\"",
+        "feedback": "You name the pattern without hostility, keep the door open, and decline to pay the toll silence is charging."
+      }
+    ],
+    "rationale": "The silent treatment makes you the negotiator of your own punishment: the longer the frost, the more you offer. The counter is to make silence unprofitable — warmly, once: I see it, I'm available, I won't bid against myself. Then genuinely go live your life. You can't be frozen out of a room you're not standing in."
+  },
+  {
+    "id": "lb-001",
+    "tactic": "love-bombing",
+    "arena": "dating",
+    "difficulty": 3,
+    "setup": "You've been dating someone for two weeks. It's been intense and genuinely fun. Tonight, over dinner, they take your hand.",
+    "line": "\"I've never felt anything like this in my life. You're my soulmate — I knew it the first night. Let's not waste time playing games… move in with me. Why wait, when it's this real?\"",
+    "responses": [
+      {
+        "style": "doormat",
+        "text": "\"I mean… wow. Okay. Yeah, maybe — I could talk to my landlord, I guess.\"",
+        "feedback": "You just let two weeks of chemistry overwrite your own pace. Speed is the point — swept-away people don't evaluate."
+      },
+      {
+        "style": "aggressive",
+        "text": "\"Two weeks and you're doing the soulmate speech? That's a giant red flag. This is textbook love bombing.\"",
+        "feedback": "If they're genuinely smitten rather than manipulative, you just torched something real; the diagnosis could have waited for the data."
+      },
+      {
+        "style": "assertive",
+        "text": "\"I'm really enjoying this too. And I move slower than that — moving in is a year-in conversation for me, not a week-two one. If this is real, it'll still be real at my pace.\"",
+        "feedback": "The perfect filter: genuine warmth plus an unmovable pace. How they react to 'slower' tells you everything."
+      }
+    ],
+    "rationale": "Love bombing's tell isn't the affection — it's the schedule, and what happens when you slow it down. You don't have to decide tonight whether this is manipulation or infatuation. Set your pace and watch: real interest accepts a tempo; a manufactured whirlwind punishes you for stepping out of it. The boundary is also the test."
+  },
+  {
+    "id": "wp-001",
+    "tactic": "credit-stealing",
+    "arena": "workplace",
+    "difficulty": 2,
+    "setup": "In the all-hands, your manager presents the quarterly results. The campaign that drove them was your work, and Tom knows it — he handled only the scheduling.",
+    "line": "\"And huge credit to Tom for the campaign — he absolutely knocked it out of the park this quarter.\" (Tom smiles and says nothing.)",
+    "responses": [
+      {
+        "style": "doormat",
+        "text": "(Say nothing in the meeting, then vent to a friend that evening about how unfair it was.)",
+        "feedback": "Uncorrected credit hardens into record within days. By promotion season this meeting is 'evidence.'"
+      },
+      {
+        "style": "aggressive",
+        "text": "\"Sorry — Tom? Tom scheduled some posts. That campaign was mine end to end, and honestly it's insulting to hear this.\"",
+        "feedback": "Accurate, but the room will remember the temperature, not the correction. You gave them a reason to side with Tom."
+      },
+      {
+        "style": "assertive",
+        "text": "\"Glad the campaign landed! Tom ran the scheduling side — I designed and led it, so I'm happy to walk anyone through what drove the numbers.\" (Then a friendly follow-up email recapping roles, cc'ing your manager.)",
+        "feedback": "Cheerful, factual, immediate, and then written down. Credit corrected without a single sharp edge for anyone to cite."
+      }
+    ],
+    "rationale": "Credit capture relies on the social booby trap: correcting the record in the room feels petty, so most people don't — and silence notarizes the theft. The counter is warm precision, fast: claim your work in upbeat, factual language, then create a paper trail. In workplaces, what's written and unobjected-to becomes the truth."
+  },
+  {
+    "id": "fp-001",
+    "tactic": "fair-disagreement",
+    "arena": "friends",
+    "difficulty": 3,
+    "setup": "You tell your friend about a fight with your brother, expecting backup. She listens to the whole thing, then pauses.",
+    "line": "\"I love you, and I'm on your side. But honestly? I think you were out of line too. You said the thing about his job knowing it would land hard. That's my honest read.\"",
+    "responses": [
+      {
+        "style": "doormat",
+        "text": "\"Oh… yeah. You're right, it was all my fault really. I'm the problem, as usual.\"",
+        "feedback": "She said 'you were out of line too' — collapsing into 'I'm the whole problem' isn't accountability, it's a spiral."
+      },
+      {
+        "style": "aggressive",
+        "text": "\"Wow. I come to you hurting and you take his side? With friends like you, honestly.\"",
+        "feedback": "She engaged your actual behavior, owned the opinion as hers, and kept the warmth on. Punishing that teaches friends to just flatter you."
+      },
+      {
+        "style": "assertive",
+        "text": "\"Ouch. Okay — that's fair, the job comment was a cheap shot. Thanks for being straight with me. I still think he started it, but I own my part.\"",
+        "feedback": "You took the accurate piece, kept your own view, and rewarded honesty. This is what the skill is actually for."
+      }
+    ],
+    "rationale": "Not everything that stings is a tactic. Check the tells: she addressed your specific behavior, spoke only for herself, stayed warm, and can coexist with your disagreement. That's honest friendship, not betrayal. Assertiveness cuts both ways — it's also the strength to receive a fair hit without folding or firing back."
+  },
+  {
+    "id": "fp-002",
+    "tactic": "fair-boundary",
+    "arena": "family",
+    "difficulty": 3,
+    "setup": "Money is tight this month and you ask your sister for a loan — she's helped before. She takes a breath.",
+    "line": "\"I love you, and this time the answer is no. The last two loans stressed me out more than I ever told you. I'm just not comfortable lending money anymore — to anyone. Dinner's on me Sunday though, okay?\"",
+    "responses": [
+      {
+        "style": "doormat",
+        "text": "\"Oh god, of course, I'm so sorry I even asked. I'm the worst. Please forget I said anything.\"",
+        "feedback": "Excessive self-flagellation puts her in the position of comforting you for her own boundary — a guilt trip wearing an apology."
+      },
+      {
+        "style": "aggressive",
+        "text": "\"Seriously? After I helped you move twice? Good to know where I stand. Enjoy your dinner.\"",
+        "feedback": "That's the Ledger — the exact tactic this app trains you to defend against, now running in your voice."
+      },
+      {
+        "style": "assertive",
+        "text": "\"That's completely fair, and thank you for telling me straight instead of going distant. I'll figure it out — and yes to Sunday.\"",
+        "feedback": "You took the no gracefully, honored her honesty, and kept the relationship fully intact. Boundary met, no debt created."
+      }
+    ],
+    "rationale": "A clear, kind 'no' with continued warmth is a healthy boundary — the very thing you're learning to set. The tells: it's specific, explained once without groveling, and the relationship stays open (dinner still stands). The real test of this whole curriculum is whether you can respect a boundary as gracefully as you'd hold one."
+  }
+]
